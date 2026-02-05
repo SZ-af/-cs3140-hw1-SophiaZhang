@@ -63,10 +63,15 @@ const student = {
   grades: [85, 92, 78, 90, 88],
   
   getAverage: function() {
-    // TODO: Return average of this.grades
+    let sum = 0;
+    for (const grade of this.grades) {
+        sum += grade;
+    }
+    return sum/this.grades.length;
   },
   
   isHonorRoll: function() {
-    // TODO: Return true if average > 85
+    return this.getAverage() > 85;
   }
 };
+
